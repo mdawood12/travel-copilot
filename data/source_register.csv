@@ -1,0 +1,21 @@
+doc_id,title,authority,module,tier,url,format,language,date_accessed,last_updated_by_source,content_hash,last_checked,last_changed,status
+uk_visitor_001,Visit the UK as a Standard Visitor,GOV.UK,visitor,1,https://www.gov.uk/standard-visitor,html,en,2026-12-03,,,2026-12-03,,active
+uk_visitor_002,Immigration Rules Appendix V Visitor,Home Office,visitor,1,https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor,html,en,2026-12-03,2026-11-30,,2026-12-03,,active
+uk_study_001,Student visa,GOV.UK,study,1,https://www.gov.uk/student-visa,html,en,2026-12-03,,,2026-12-03,,active
+uk_study_002,Immigration Rules Appendix Student,Home Office,study,1,https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student,html,en,2026-12-03,,,2026-12-03,,active
+uk_study_003,Student and Child Student caseworker guidance,Home Office,study,1,https://www.gov.uk/government/publications/student-route-caseworker-guidance,pdf,en,2026-12-03,2026-10-16,,2026-12-03,,active
+uk_dep_001,Student visa family members,GOV.UK,dependant,1,https://www.gov.uk/student-visa/family-members,html,en,2026-12-03,,,2026-12-03,,active
+pk_law_001,The Passports Act 1974,Pakistan Code,pakistan_law,1,https://pakistancode.gov.pk/pdffiles/administrator0ca6ad9e71e29aa62dce67b3f67aff45.pdf,pdf,en,2026-12-03,,,2026-12-03,,active
+pk_law_002,The Emigration Ordinance 1979,Pakistan Code,pakistan_law,1,https://pakistancode.gov.pk/pdffiles/administrator134638c99323be93a26c9cb34428ac7f.pdf,pdf,en,2026-12-03,,,2026-12-03,,active
+pk_law_003,The Exit from Pakistan (Control) Ordinance 1981,Pakistan Code,pakistan_law,1,https://pakistancode.gov.pk/pdffiles/administratorbd77c05f4a3969b21836d95342e5fc34.pdf,pdf,en,2026-12-03,,,2026-12-03,,active
+pk_law_004,The Passport Rules 1974,Federal Government,pakistan_law,2,https://paklawyer.com/wp-content/uploads/2019/10/Passport-Rules-1974-1.pdf,pdf,en,2026-12-03,,,2026-12-03,,active
+ca_visitor_001,Visit Canada,IRCC,visitor,1,https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html,html,en,2026-12-03,,,2026-12-03,,active
+ca_visitor_002,Visitor visa how to apply,IRCC,visitor,1,https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html,html,en,2026-12-03,,,2026-12-03,,active
+ca_study_001,Study permit,IRCC,study,1,https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html,html,en,2026-12-03,,,2026-12-03,,active
+ca_study_002,Proof of financial support,IRCC,study,1,https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html,html,en,2026-12-03,,,2026-12-03,,active
+ca_study_003,Designated learning institutions list,IRCC,study,1,https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html,html,en,2026-12-03,,,2026-12-03,,active
+ca_form_001,Application forms and guides,IRCC,forms,1,https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides.html,html,en,2026-12-03,,,2026-12-03,,active
+hec_attest_001,Attestation of Degrees Diplomas Certificates,HEC,attestation,1,https://www.hec.gov.pk/english/services/students/DAS/Pages/Degree-Attestation.aspx,html,en,2026-12-04,,,2026-12-04,,active
+hec_attest_002,Attestation requirements and fee schedule,HEC,attestation,1,https://www.hec.gov.pk/english/services/students/DAS/Pages/Degree-Attestation.aspx,pdf,en,2026-12-04,,,2026-12-04,,active
+hec_equiv_001,Equivalence of Qualifications,HEC,equivalence,1,https://www.hec.gov.pk/english/services/students/DES/Pages/SystemandProcedure.aspx,pdf,en,2026-12-04,,,2026-12-04,,active
+hec_recog_001,Recognised Universities,HEC,recognition,1,https://www.hec.gov.pk/english/universities/pages/recognised.aspx,html,en,2026-12-04,,,2026-12-04,,active
