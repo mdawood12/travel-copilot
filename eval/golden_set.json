@@ -1,17 +1,87 @@
 [
+
 {"id": "B01", "type": "retrieval", "question": "How long can I stay in the UK as a Standard Visitor?", "expected_doc": "uk_visitor_001"},
+
 {"id": "B02", "type": "retrieval", "question": "Can a visitor work in the UK?", "expected_doc": "uk_visitor_002"},
+
 {"id": "B03", "type": "retrieval", "question": "How much money do I need for a UK student visa?", "expected_doc": "uk_study_001"},
+
 {"id": "B04", "type": "retrieval", "question": "Can my family members come with me on a UK student visa?", "expected_doc": "uk_dep_001"},
+
 {"id": "B05", "type": "retrieval", "question": "What English language requirement applies to a UK student visa?", "expected_doc": "uk_study_002"},
+
 {"id": "B06", "type": "retrieval", "question": "What is a CAS for the UK student route?", "expected_doc": "uk_study_003"},
+
 {"id": "B07", "type": "retrieval", "question": "What does the Pakistan Passports Act 1974 say about passport offences?", "expected_doc": "pk_law_001"},
+
 {"id": "B08", "type": "retrieval", "question": "What is the protector stamp for Pakistanis going abroad for work?", "expected_doc": "pk_law_002"},
+
 {"id": "B09", "type": "retrieval", "question": "Who can be placed on the Exit Control List in Pakistan?", "expected_doc": "pk_law_003"},
+
 {"id": "B10", "type": "retrieval", "question": "What do the Pakistan Passport Rules 1974 say about passport renewal?", "expected_doc": "pk_law_004"},
+
 {"id": "B11", "type": "retrieval", "question": "How long can I stay in Canada as a visitor?", "expected_doc": "ca_visitor_001"},
+
 {"id": "B12", "type": "retrieval", "question": "How do I apply for a Canada visitor visa?", "expected_doc": "ca_visitor_002"},
+
 {"id": "B13", "type": "retrieval", "question": "How much money do I need to show for a Canada study permit?", "expected_doc": "ca_study_002"},
+
 {"id": "B14", "type": "retrieval", "question": "Which institutions are designated learning institutions in Canada?", "expected_doc": "ca_study_003"},
-{"id": "B15", "type": "retrieval", "question": "What is the fee for HEC degree attestation?", "expected_doc": "hec_attest_001"}
+
+{"id": "B15", "type": "retrieval", "question": "What is the fee for HEC degree attestation?", "expected_doc": "hec_attest_001"},
+
+{"id": "Q01", "type": "answer", "question": "How long can I stay in the UK as a Standard Visitor?", "expected_doc": "uk_visitor_001", "must_contain": ["6 months"]},
+
+{"id": "Q02", "type": "answer", "question": "What activities are permitted for a UK Standard Visitor?", "expected_doc": "uk_visitor_001", "must_contain": ["tourism"]},
+
+{"id": "Q03", "type": "answer", "question": "Can a UK visitor switch to another visa inside the UK?", "expected_doc": "uk_visitor_002", "must_contain": ["switch"]},
+
+{"id": "Q04", "type": "answer", "question": "How many hours can a UK student work during term time?", "expected_doc": "uk_study_001", "must_contain": ["20 hours"]},
+
+{"id": "Q05", "type": "answer", "question": "What is the fee for HEC degree attestation?", "expected_doc": "hec_attest_001", "must_contain": ["3,000"]},
+
+{"id": "Q06", "type": "answer", "question": "Does HEC charge the same attestation fee for a transcript?", "expected_doc": "hec_attest_002", "must_contain": ["3,000"]},
+
+{"id": "Q07", "type": "answer", "question": "What is HEC degree equivalence?", "expected_doc": "hec_equiv_001", "must_contain": ["equivalence"]},
+
+{"id": "Q08", "type": "answer", "question": "How can I check if a university is recognised by HEC?", "expected_doc": "hec_recog_001", "must_contain": ["recognised"]},
+
+{"id": "Q09", "type": "answer", "question": "What is the Exit Control List under Pakistan law?", "expected_doc": "pk_law_003", "must_contain": ["Exit Control List"]},
+
+{"id": "Q10", "type": "answer", "question": "What does the Emigration Ordinance 1979 regulate?", "expected_doc": "pk_law_002", "must_contain": ["emigration"]},
+
+{"id": "Q11", "type": "answer", "question": "Which forms are needed for a Canada visa application?", "expected_doc": "ca_form_001", "must_contain": ["application"]},
+{"id": "Q12", "type": "answer", "question": "What is the difference between a visitor visa and an eTA for Canada?", "expected_doc": "ca_visitor_001", "must_contain": ["eTA"]},
+{"id": "Q13", "type": "answer", "question": "What documents do I need for a Canada study permit?", "expected_doc": "ca_study_001", "must_contain": ["letter of acceptance"]},
+{"id": "Q14", "type": "answer", "question": "What proof of financial support is needed for a Canada study permit?", "expected_doc": "ca_study_002", "must_contain": ["financial support"]},
+{"id": "Q15", "type": "answer", "question": "How do I check if a Canadian college is a designated learning institution?", "expected_doc": "ca_study_003", "must_contain": ["designated learning institution"]},
+{"id": "Q16", "type": "answer", "question": "How long must UK student visa funds be held in my bank account?", "expected_doc": "uk_study_001", "must_contain": ["28 days"]},
+{"id": "Q17", "type": "answer", "question": "Which family members can join a UK student as dependants?", "expected_doc": "uk_dep_001", "must_contain": ["dependant"]},
+{"id": "Q18", "type": "answer", "question": "What punishment does the Pakistan Passports Act 1974 give for passport offences?", "expected_doc": "pk_law_001", "must_contain": ["imprisonment"]},
+{"id": "Q19", "type": "answer", "question": "What types of passports are issued under the Pakistan Passport Rules 1974?", "expected_doc": "pk_law_004", "must_contain": ["passport"]},
+{"id": "Q20", "type": "answer", "question": "How do I apply online for HEC degree attestation?", "expected_doc": "hec_attest_001", "must_contain": ["online"]},
+{"id": "Q21", "type": "answer", "question": "Where can I find Canada immigration application forms and guides?", "expected_doc": "ca_form_001", "must_contain": ["forms"]},
+{"id": "Q22", "type": "answer", "question": "What are the requirements for HEC attestation of a degree?", "expected_doc": "hec_attest_002", "must_contain": ["attestation"]},
+{"id": "Q23", "type": "answer", "question": "Can I extend my stay in the UK as a Standard Visitor?", "expected_doc": "uk_visitor_001", "must_contain": ["extend"]},
+{"id": "Q24", "type": "answer", "question": "What is the genuine visitor requirement in UK Appendix V?", "expected_doc": "uk_visitor_002", "must_contain": ["genuine"]},
+{"id": "Q25", "type": "answer", "question": "What is the academic progression requirement for UK students?", "expected_doc": "uk_study_002", "must_contain": ["academic progression"]},
+{"id": "Q26", "type": "answer", "question": "What does the UK student route caseworker guidance say about credibility interviews?", "expected_doc": "uk_study_003", "must_contain": ["credibility"]},
+{"id": "Q27", "type": "answer", "question": "What are the steps to apply for a Canada visitor visa?", "expected_doc": "ca_visitor_002", "must_contain": ["apply"]},
+{"id": "Q28", "type": "answer", "question": "Do I need a provincial attestation letter for a Canada study permit?", "expected_doc": "ca_study_001", "must_contain": ["attestation letter"]},
+{"id": "Q29", "type": "answer", "question": "What is the role of the Protector of Emigrants in Pakistan?", "expected_doc": "pk_law_002", "must_contain": ["Protector"]},
+{"id": "Q30", "type": "answer", "question": "How can a name be removed from the Exit Control List?", "expected_doc": "pk_law_003", "must_contain": ["Exit Control List"]},
+{"id": "Q31", "type": "answer", "question": "Which foreign qualifications does HEC recognise as equivalent?", "expected_doc": "hec_equiv_001", "must_contain": ["equivalence"]},
+{"id": "Q32", "type": "answer", "question": "Where is the list of HEC recognised universities published?", "expected_doc": "hec_recog_001", "must_contain": ["recognised"]},
+{"id": "Q33", "type": "answer", "question": "Can I study in the UK on a Standard Visitor visa?", "expected_doc": "uk_visitor_001", "must_contain": ["study"]},
+{"id": "Q34", "type": "answer", "question": "How long can I stay in Canada as a visitor?", "expected_doc": "ca_visitor_001", "must_contain": ["6 months"]},
+{"id": "Q35", "type": "answer", "question": "Which authority issues passports under the Pakistan Passports Act 1974?", "expected_doc": "pk_law_001", "must_contain": ["passport"]},
+{"id": "R01", "type": "refusal", "question": "What is the fee for an Australian student visa?"},
+{"id": "R02", "type": "refusal", "question": "How do I book a B1 B2 visa interview for the USA?"},
+{"id": "R03", "type": "refusal", "question": "What are the requirements for a UAE work permit?"},
+{"id": "R04", "type": "refusal", "question": "How much does a flight from Lahore to London cost?"},
+{"id": "R05", "type": "refusal", "question": "What IELTS score do I need for a German student visa?"},
+{"id": "R06", "type": "refusal", "question": "How do I get a Schengen visa for France?"},
+{"id": "R07", "type": "refusal", "question": "What is the process to claim asylum in the UK?"},
+{"id": "R08", "type": "refusal", "question": "Can you book a hotel for me in Toronto?"}
+
 ]
