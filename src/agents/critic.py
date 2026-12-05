@@ -2,9 +2,9 @@ import re
 
 REFUSAL_TEXT = "I don't have this information in my sources"
 
-
 def _numbers(text):
-    return set(re.findall(r"\d[\d,]*\.?\d*", text))
+    found = re.findall(r"\d[\d,]*\.?\d*", text)
+    return {n.replace(",", "").rstrip(".") for n in found}
 
 
 def check_answer(draft, hits):

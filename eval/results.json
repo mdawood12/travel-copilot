@@ -1,0 +1,340 @@
+[
+  {
+    "id": "Q01",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "You can usually stay in the UK for up to 6 months [2, 4]. If you choose to apply for a long-term Standard Visitor visa (which lasts 2, 5 or 10 years), you can stay for a maximum of 6 months on each visit [1]."
+  },
+  {
+    "id": "Q02",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "As a Standard Visitor, you can visit the UK for tourism, business, study (courses up to 6 months), and other permitted activities [2]. Specifically, permitted activities include:\n\n* Tourism, such as taking a holiday or vacation [2]\n* Seeing family or friends [2]\n* Volunteering for up to 30 days with a registered charity [2]\n* Passing through the UK to another country ('in transit') [1, 2]\n* Certain business activities, such as:\n  * Attending interviews, meetings, conferences, and seminars [1]\n  * Negotiating and signing deals and contracts [1]\n  * Attending trade fairs to promote your business (you cannot sell things) [1]\n  * Getting work-related training if employed overseas [1]\n  * Giving a one-off or short series of non-profit, non-commercial talks (subject to permitted paid engagement rules) [1]\n  * Carrying out site visits and inspections [1]\n  * Overseeing the delivery of goods and services provided by a UK company to your overseas company [1]\n  * Delivering training or sharing knowledge on internal projects with UK employees of your overseas employer [1]\n  * Specific activities related to an eligible contract of purchase, supply, or lease with a UK company or organization [1]\n* Certain paid engagements or events (a 'permitted paid engagement') as an expert in your profession [1, 2]\n* Acting as an expert in your profession, such as giving lectures or performing [2]\n* Certain Erasmus+ placements [2]\n* Taking part in a school exchange programme [2]\n* Doing a recreational course of up to 30 days, such as a dance course [2]\n* Studying, doing a placement, or taking an exam as an academic, senior doctor, or dentist [2]\n* Medical reasons [2]\n* Certain additional activities if employed overseas in specific job roles (such as an artist, entertainer, musician, sportsperson, lawyer, scientist, researcher, and others listed in the visitor rules) [4]\n* Studying at an accredited institution (including English language courses and Erasmus+ placements), doing short relevant research, doing an elective placement (if studying medicine, veterinary medicine and science, nursing, midwifery, or dentistry), sitting entrance exams/re-exams/PhD oral exams, doing an unpaid clinical attachment as a medical/dental/nursing school graduate, or taking the OSCE or PLAB test (courses must be no more than 6 months long, unless distance learning) [4]"
+  },
+  {
+    "id": "Q03",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "switch"
+    ],
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "Q04",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "During term time, the number of hours a UK student is permitted to work depends on their course level and sponsor type:\n\n* **Full-time course at degree level or above** (sponsored by a higher education provider with a track record of compliance or an overseas higher education institution for a short-term study abroad programme): up to **20 hours per week** during term-time [2, 7].\n* **Full-time course below degree level** (sponsored by a higher education provider with a track record of compliance): up to **10 hours per week** during term-time [2, 7].\n* **All other study** (including all part-time study and sponsors that are not higher education providers with a track record of compliance or overseas higher education institutions): **no employment permitted** [2, 7]."
+  },
+  {
+    "id": "Q05",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "The attestation fee is Rs. 3,000 per document (degree, transcript, provisional certificate, or HEC equivalence letter) [1]."
+  },
+  {
+    "id": "Q06",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Yes, the attestation fee for a transcript is Rs. 3,000 per document, which is the same fee charged for a degree, provisional certificate, or HEC equivalence letter [1]."
+  },
+  {
+    "id": "Q07",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Degrees awarded by foreign Universities/DAIs are not attested by HEC, and instead, HEC issues equivalence letters against foreign qualifications [1]. HEC provides services related to the equivalence of qualifications awarded by foreign and local universities/DAIs and approved Deeni institutions [6]. HEC grants equivalence on an individual basis upon submission of an application along with supporting documents and fees to be paid through 1-Link [6]. The web link for the equivalence of foreign degrees is https://eservices.hec.gov.pk [1]."
+  },
+  {
+    "id": "Q08",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "recognised"
+    ],
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "Q09",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "Exit Control List"
+    ],
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "Q10",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "The Emigration Ordinance 1979 regulates the emigration of citizens of Pakistan to all countries of the world for the time being recognised by Pakistan [8]."
+  },
+  {
+    "id": "Q11",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Based on the provided sources, the forms that may be used for a Canada visitor visa (temporary resident visa) application include:\n\n* **IMM 5257** \u2013 Application for visitor visa (temporary resident visa) [7]\n* **IMM 5257 SCH1** \u2013 Schedule 1: Application for Temporary Residence [7]\n* **IMM 5409** \u2013 Statutory Declaration of Common-Law Union \u2013 Temporary and Permanent Residence (if applicable) [3, 7]\n* **IMM 5645** \u2013 Family Information form (may be included in your document checklist) [3]\n* **IMM 5476** \u2013 Use of a Representative Form (if using an authorized representative) [3, 7]\n* **IMM 5475** \u2013 Authority to Release Personal Information to a Designated Individual form (if authorizing information to be released to someone other than yourself) [3, 7]\n* **IMM 5484** \u2013 Document Checklist: Temporary Resident Visa (Visitor Visa) outside of Canada [7]"
+  },
+  {
+    "id": "Q12",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "eTA"
+    ],
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "Q13",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "letter of acceptance"
+    ],
+    "answer": "To get a Canada study permit, you must prove that you have enough money, without working in Canada, to pay for tuition fees, living expenses, and transportation to and from Canada for yourself and accompanying family members [2]. \n\nCommon documents that can be used to show proof of funds include:\n* A receipt from your designated learning institution showing proof you paid for the first year of your tuition and housing fees, accompanied by other documents proving sufficient funds for living expenses and transportation costs [2].\n* Proof of a student or education loan from a bank [2].\n* Proof of a scholarship or that you are in a Government of Canada\u2013funded educational program [2].\n* Pay stubs from recent employment [2].\n* A letter from the person or institution giving you money that includes their employment or occupation, relationship to you, number of dependants, amount of support, proof of relationship, and evidence of financial support including a copy of their identification photo or proof of business registration [2].\n* Proof of a Canadian bank account in your name if money was transferred to Canada [2].\n* A guaranteed investment certificate from a Canadian financial institution [2].\n* Bank statements (for your Canadian or foreign bank account) for the past 6 months, including the month you submitted your application or the month prior, along with documentation showing the source of income [2].\n* Financial documents related to a pension plan [2].\n* Proof of income from rental properties [2]."
+  },
+  {
+    "id": "Q14",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "To get a Canada study permit, you must prove you have enough money\u2014without working in Canada\u2014to pay for your tuition fees, living expenses for yourself and any accompanying family members, and transportation to and from Canada for yourself and your accompanying family members [1]. \n\nYou must show you have enough financial resources for the first year of your studies, and for programs lasting more than a year, you must explain how you plan to pay for the full duration of your studies [1]. \n\nCommon documents you can use as proof of funds include:\n* Tuition and study costs: Proof that you paid your first year of tuition and housing fees (such as a receipt from your designated learning institution), proof of a student or education loan from a bank, or proof of a scholarship or participation in a Government of Canada-funded educational program [1].\n* Employment and other financial support: Recent pay stubs or a letter from the person or institution providing you money (including their employment/occupation, relationship to you, number of dependants, and the support amount), along with proof of your relationship and a copy of their ID photo or business registration [1].\n* Banking and other income: Proof of a Canadian bank account in your name (if you transferred money), a guaranteed investment certificate from a Canadian financial institution, or bank statements for your Canadian or foreign bank account for the past 6 months (including the application month or the prior month) showing the source of income [1]. Financial documents related to a pension plan or proof of income from rental properties can also be used [1].\n\nAdditionally, if your country uses foreign exchange controls, you must prove you will be allowed to export funds for all of your expenses [1]."
+  },
+  {
+    "id": "Q15",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "To check if a Canadian college is a designated learning institution (DLI), you can search through the list of designated learning institutions by typing in keywords such as the name of the school or the city [1]. You can also select the type of DLI you are looking for by choosing a tab based on the type of school you want to attend, or explore schools by choosing a province or territory [1]."
+  },
+  {
+    "id": "Q16",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "You must hold the required level of funds for a consecutive 28-day period [1] (or for 28 days in a row [2]). The end date of this 28-day period must be no more than 31 days before the date you apply for your visa [1, 2]. \n\nHowever, you do not need to show funds for a 28-day period if you are relying on:\n- A student loan [1, 2]\n- An award from an official financial sponsor [1] (or official financial sponsorship) [2]\n- Where you are receiving some portion of the funds or other financial sponsorship from your student sponsor (such as a bursary) [1]"
+  },
+  {
+    "id": "Q17",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "A UK student's partner and children ('dependants') may be able to join them or stay longer in the UK [1], [3]. \n\nEligible family members include:\n* Your husband, wife, or civil partner [1], [3].\n* Your unmarried partner [1], [3].\n* Your child under 18 years old, including if they were born in the UK during your stay [1], [3]. This includes dependent children of either the Student or their partner [3]."
+  },
+  {
+    "id": "Q18",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Based on the provided sources, the punishments for offences under the Passports Act, 1974 are as follows:\n\n* **Contravention of section 3 (such as departing or attempting to depart without a passport, or visiting a foreign country without a valid passport) or entering Pakistan without a passport:** A citizen of Pakistan who is of the age of twelve years or more shall be punishable with imprisonment for a term which may extend to one year, or with fine, or with both [1]. \n* **Offences relating to passports under section 6, sub-section (1) (such as making false statements, forging or tampering with documents/passports, wrongful possession, trafficking, or obtaining more than one passport):** A person shall be punishable with imprisonment which may extend to three years, or with fine, or with both [4]. \n* **Exception for passport trafficking (clause (h) of section 6(1)):** A person guilty of this offence shall be punished with rigorous imprisonment for a term which shall not be less than six months and with fine which shall not be less than one thousand rupees [4]."
+  },
+  {
+    "id": "Q19",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "passport"
+    ],
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "Q20",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "To apply online for HEC degree attestation, you must complete the following steps:\n\n1. **Sign-in / Sign-up:** Create a new account by selecting the \u201cSign-up\" option or log in with your registered credentials at www.eservices.hec.gov.pk [1]. Select the \u201cDegree Attestation\" option from the menu on the left side of your dashboard [1].\n2. **Personal Details:** Enter your personal information, including your name, father's name, date of birth, marital status, gender, and address, ensuring they are identical on your CNIC and all educational documents [1].\n3. **Degree Details:** Provide your complete academic information (such as level of education, duration, degree title, campus/affiliated college, session, and registration/roll/seat/serial number) and select the degree program from the checkbox options for which attestation is required [1].\n4. **Attestation Details:** Select the required document types (Degree, Transcript, Provisional Certificate, or HEC Equivalence Letter) based on your chosen degree program, allowing the system to automatically calculate the fee [1]. \n5. **Document Upload:** Upload clear and legible scanned copies of your CNIC (both front and back), your degree(s), transcript(s), Provisional Certificate(s), or HEC Equivalence Letter(s), along with any additional supporting documents under the \u201cOther Documents\" tab [1]. \n6. **Verify Details:** Carefully review all entered information and uploaded documents, then select the undertaking checkbox to confirm accuracy and take full responsibility [1].\n7. **Payment through 1-Link (1-Bill):** The attestation fee is Rs. 3,000 per document [1]. Click the \u201cProceed for Payment\" button to automatically generate a Consumer Number, complete the payment through your preferred online banking channel or platform, and then click the \u201cVerify Payment\" button in your account to automatically submit the application to HEC [3]."
+  },
+  {
+    "id": "Q21",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "You can find IRCC application forms and instructions on the Canada.ca website under application forms and guides [1]."
+  },
+  {
+    "id": "Q22",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "To obtain an HEC e-Attestation Certificate, applicants must complete the following online process and requirements:\n\n* **Online Application:** Applications can be submitted 24/7 through the online portal at www.eservices.hec.gov.pk [1]. \n* **Personal Details & Identity:** Applicants must enter personal information such as name, father's name, date of birth, marital status, gender, and address [1]. Personal details on the CNIC and all educational documents must be identical, otherwise the attestation process will not be initiated [1].\n* **Degree Details:** Applicants must provide complete academic information including level of education, duration, degree title, campus/affiliated college, session, and registration/roll/seat/serial number [1]. \n* **Document Upload:** Applicants must upload clear and legible scanned copies of their CNIC (both front and back) along with degrees, transcripts, provisional certificates, or HEC equivalence letters [1]. Educational documents must be in PDF format, and a passport-size picture with a plain blue or white background must be uploaded [5]. Attestation of photocopies is no longer offered [3].\n* **Document Restrictions:** Documents with overwriting, erasures, or alterations will not be attested [3]. Degrees awarded by foreign universities/DAIs are not directly attested by HEC (though HEC issues and attests equivalence letters for foreign qualifications) [3].\n* **Specific Program Requirements:**\n  * For Medical or Nursing degrees, applicants must upload their professional registration card/certificate from the relevant professional body/council (such as PMDC/PNMC) under the \"other documents\" tab [3].\n  * For MS/MPhil or equivalent programs launched after 7 November 2013, an HEC-issued NOC is mandatory [3].\n  * For PhD degrees, the applicant's name must appear in the PhD Country Directory (PCD) [3].\n* **Fee Payment:** The attestation fee is Rs. 3,000 per document (degree, transcript, provisional certificate, or HEC equivalence letter) [1]. The fee is paid through 1-Link (1-Bill) using a generated Consumer Number, and the payment must be verified in the portal [1, 3]."
+  },
+  {
+    "id": "Q23",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Yes, you may be able to extend your stay if you have permission to be in the UK for less than 6 months [1]. You can extend your stay up to a total of 6 months [1]. \n\nYou can only apply to stay in the UK for longer than 6 months if you are:\n- a patient receiving medical treatment [1]\n- an academic and you still meet the eligibility requirements [1]\n- a graduate retaking the Professional and Linguistic Assessment Board (PLAB) test or doing a clinical attachment [1]\n\nTo extend your stay, you must apply while you are still in the UK and before your current visa or permission expires [1]. You must pay the \u00a31,172 fee regardless of your nationality [1]. There is no fee to have your fingerprints and a photo (biometric information) taken [1]."
+  },
+  {
+    "id": "Q24",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Based on the sources, the genuine visitor requirement means the applicant must satisfy the decision maker that they:\n\n* Will leave the UK at the end of their visit [2].\n* Will not live in the UK for extended periods through frequent or successive visits, or make the UK their main home [2].\n* Are genuinely seeking entry or stay for a purpose that is permitted under the Visitor route as set out in Appendix Visitor: Permitted Activities and at V 13.3 [2].\n* Will not undertake any of the prohibited activities set out in V 4.4. to V 4.6 [2].\n* Must have sufficient funds to cover all reasonable costs in relation to their visit without working or accessing public funds, including the cost of the return or onward journey, any costs relating to their dependants, and the cost of planned activities such as private medical treatment, and show that any funds they rely upon are held in a financial institution permitted under FIN 2.1 in Appendix Finance [2]."
+  },
+  {
+    "id": "Q25",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "The academic progression requirement ensures that students who wish to study a further course in the UK are progressing academically rather than simply seeking to extend their stay [1], [3]. \n\n**Who it applies to:**\n* The requirement applies to students who have previously been granted permission as a Student or a Tier 4 (General) Student and are applying for permission to stay (from within the UK) [1], [3].\n* Applicants making a Student application from overseas are not required to show academic progression [1].\n\n**General Requirements:**\n* Applicants must have successfully completed their previous course unless an exception under Appendix Student ST 14.4 applies [1].\n* Applicants must show that the course for which their Confirmation of Acceptance for Studies (CAS) has been issued is at a higher level than their previous course [1]. \n* A new course at the same level is only permitted if certain conditions are met, such as the student sponsor being a higher education provider with a track record of compliance, the course being at degree level or above, and the sponsor confirming the new course is connected to the previous course or supports the applicant's genuine career aspirations [1], [6].\n\n**Exemptions:**\n* An applicant does not need to show academic progression if they fall under the exemptions listed in Appendix Student ST 14.4 [1].\n* Specific circumstances where an applicant does not need to show higher-level studies include:\n  * Resitting exams or repeating modules [6].\n  * Applying for the first time to a new institution to complete a course started at an institution that lost its student sponsorship licence [6].\n  * Applying after working as a student union sabbatical officer to complete a qualification started under their last Student or Tier 4 (General) visa [6].\n  * Completing a PhD or other doctorate started under their previous visa [6].\n  * Progressing onto an integrated master\u2019s or PhD programme at the higher level of that programme [1]."
+  },
+  {
+    "id": "Q26",
+    "content_ok": true,
+    "parity_ok": false,
+    "faithful": true,
+    "missing": [],
+    "answer": "Based on the sources, caseworker guidance regarding credibility interviews includes the following:\n\n* Caseworkers must consider all information provided in the application and, if applicable, in the credibility interview to assess an applicant's credibility [4].\n* A caseworker must not refuse an applicant on genuineness grounds without interviewing them, unless the application has been refused previously on genuine student grounds with no changes in material circumstances or new evidence, or there have been a significant number of identical or very similar applications where a sample has been interviewed and the applicants were found not to be genuine [4].\n* For in-country applications, the caseworker must complete an interview referral authorised by their manager and forward it to the interview administration team [8].\n* For out-of-country applications, Entry Clearance Officers must refer to an Entry Clearance Manager to authorise the interview [8].\n* Interviews may be conducted via telephone (where the caseworker contacts the applicant by phone and asks if they can answer questions about their application) or by contacting the applicant by email or telephone to arrange an interview at a designated time and location [8].\n* If an applicant fails to undertake an interview without a reasonable explanation, the caseworker must consider refusing the application under Part Suitability (paragraph SUI 14.1(a) for entry clearance or permission to stay applications) [8]."
+  },
+  {
+    "id": "Q27",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "To apply for a Canada visitor visa, follow these steps:\n\n1. Determine the way you apply and the documents you need based on the reason you are travelling to Canada [1].\n2. Gather your required documents, which include a digital copy of your valid (not expired) passport or travel document valid for at least 6 months from your planned travel date [1]. Depending on your specific situation or document checklist, you may also need to include other documents such as previous passports and visas, an itinerary, bank account statements for at least 6 months, employer information, or a letter of invitation [1, 3, 6]. \n3. Pay your fees at the end of your application using a valid credit or debit card [3]. The total fees are:\n   - Visitor visa processing fee: Individual: $100; Family (5 or more people): $500 [3].\n   - Biometrics fee: Individual: $85; Family: up to $170 (if you are eligible) [3].\n4. Submit your application online through the IRCC Portal or the IRCC Secure account [3]."
+  },
+  {
+    "id": "Q28",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "You do not need a provincial attestation letter (PAL) or a territorial attestation letter (TAL) if you are applying after January 1, 2026, for a degree-granting graduate program at a public designated learning institution (DLI) offering master\u2019s or doctoral degrees [1]."
+  },
+  {
+    "id": "Q29",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Based on the provided sources, the role and duties of a Protector of Emigrants include:\n\n* The secretary of the division concerned may appoint a person to be a Protector of Emigrants and define the area to which their authority extends [1].\n* Every Protector of Emigrants is a public servant within the meaning of the Pakistan Penal Code (Act XLV of 1860) [1].\n* They must discharge such general duties as may be assigned to them by the secretary of the division concerned [1].\n* The Director-General, a Protector of Emigrants, or any authorized officer may exercise powers regarding the searching and detention of vessels, conveyances, ports, or points of entry or departure to prevent offences or smuggling under the Ordinance [3].\n* Intending emigrants must appear before the Protector of Emigrants in person or via prescribed modern devices/video links, along with their Overseas Employment Promoter or authorized representative, to furnish prescribed information before emigrating [2]."
+  },
+  {
+    "id": "Q30",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "Exit Control List"
+    ],
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "Q31",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "equivalence"
+    ],
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "Q32",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "The list of HEC recognized universities is published on the HEC website at https://www.hec.gov.pk/english/universities/pages/recognised.aspx [1]."
+  },
+  {
+    "id": "Q33",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Yes, you can visit the UK as a Standard Visitor for study (courses up to 6 months) [1]. \n\nSpecifically, you can visit the UK for up to 6 months to:\n- Study at an accredited institution (including English language courses and Erasmus+ placements) [7]\n- Do a short piece of research that\u2019s relevant to your course overseas [7]\n- Do an \u2018elective\u2019 - an optional additional placement, if you\u2019re studying medicine, veterinary medicine and science, nursing, midwifery or dentistry [7]\n- Sit an entrance exam, retake an exam or course module, or do a PhD oral exam (a viva) [7]\n- Do an unpaid clinical attachment if you\u2019re a graduate from a medical, dental or nursing school [7]\n- Take the Objective Structured Clinical Examination (OSCE) test or the Professional and Linguistic Assessment Board (PLAB) test [7]\n\nTo study at an accredited institution, you must prove that:\n- You\u2019ve been accepted onto a course provided by an accredited UK institution [7]\n- The course is no more than 6 months long (unless it\u2019s a distance learning course) [7]\n\nIf you are doing a distance learning course, your course can last longer than 6 months because most of your study will happen outside of the UK, and you can visit to do certain activities like attend induction weeks, do face-to-face intensive learning, have progress checks, or sit exams or assessments [7]."
+  },
+  {
+    "id": "Q34",
+    "content_ok": false,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [
+      "6 months"
+    ],
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "Q35",
+    "content_ok": true,
+    "parity_ok": true,
+    "faithful": true,
+    "missing": [],
+    "answer": "Under the Pakistan Passports Act 1974, passports are issued by or under the authority of the Federal Government [1]."
+  },
+  {
+    "id": "R01",
+    "refusal_ok": true,
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "R02",
+    "refusal_ok": true,
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "R03",
+    "refusal_ok": true,
+    "answer": "I don't have this information in my sources [1, 2, 3, 4, 5, 6, 7, 8]."
+  },
+  {
+    "id": "R04",
+    "refusal_ok": true,
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "R05",
+    "refusal_ok": true,
+    "answer": "I don't have this information in my sources [1], [2], [3], [4], [5], [6], [7], [8]."
+  },
+  {
+    "id": "R06",
+    "refusal_ok": true,
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "R07",
+    "refusal_ok": true,
+    "answer": "I don't have this information in my sources."
+  },
+  {
+    "id": "R08",
+    "refusal_ok": true,
+    "answer": "I don't have this information in my sources."
+  }
+]

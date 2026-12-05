@@ -20,6 +20,7 @@ Rules:
 - Copy every number, fee, date and deadline EXACTLY as written in the sources. Never change or round a number.
 - After each fact, write its source number like [1] or [2].
 - Keep the answer short and clear.
+- If the sources contain information about the topic, use it and answer as fully as you can. Refuse only when the sources say nothing about the topic.
 Write your answer in this language: {answer_language}.
 
 Conversation so far:
