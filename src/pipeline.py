@@ -64,24 +64,15 @@ def make_citations(hits):
 
 
 def answer(text, session_id=None):
-    language = detect_language(text)
-    hits = hybrid_search(text)
-    history = get_history(session_id) if session_id else []
-    history_text = "\n".join(
-        f"Q: {turn['question']}\nA: {turn['answer']}" for turn in history
-    ) or "(no previous conversation)"
-    prompt = PROMPT_TEMPLATE.format(
-        context=build_context(hits),
-        question=text,
-        history=history_text,
-        answer_language=LANGUAGE_NAMES[language],
-    )
-    reply = ask_llm(prompt)
+    from src.graph.workflow import run_graph
+
+    result = run_graph(text, session_id)
+    reply = result["draft"]
     if session_id:
         add_turn(session_id, text, reply)
     return {
         "answer": reply,
-        "citations": make_citations(hits),
-        "language": language,
+        "citations": make_citations(result["hits"]),
+        "language": result["language"],
         "as_of": data_as_of(),
     }

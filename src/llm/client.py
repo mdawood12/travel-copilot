@@ -21,5 +21,13 @@ def get_llm():
 
 
 def ask_llm(prompt):
-    response = get_llm().invoke(prompt)
-    return response.content
+    content = get_llm().invoke(prompt).content
+    if isinstance(content, list):
+        parts = []
+        for block in content:
+            if isinstance(block, dict):
+                parts.append(block.get("text", ""))
+            else:
+                parts.append(str(block))
+        return "".join(parts)
+    return content
