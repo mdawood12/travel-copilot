@@ -3,6 +3,7 @@ from datetime import date
 
 from src.config import SOURCE_REGISTER_PATH
 from src.llm.client import ask_llm
+from src.memory.short_term import add_turn, get_history
 from src.retrieval.hybrid import hybrid_search
 
 PROMPT_TEMPLATE = """You are a travel and immigration compliance assistant.
@@ -12,6 +13,9 @@ Rules:
 - Copy every number, fee, date and deadline EXACTLY as written in the sources. Never change or round a number.
 - After each fact, write its source number like [1] or [2].
 - Keep the answer short and clear.
+
+Conversation so far:
+{history}
 
 Sources:
 {context}
@@ -25,6 +29,7 @@ def build_context(hits):
     for i, hit in enumerate(hits):
         blocks.append(f"[{i + 1}] {hit['title']} ({hit['url']})\n{hit['text']}")
     return "\n\n".join(blocks)
+
 
 def data_as_of():
     with open(SOURCE_REGISTER_PATH, newline="", encoding="utf-8") as f:
@@ -52,8 +57,16 @@ def make_citations(hits):
 
 def answer(text, session_id=None):
     hits = hybrid_search(text)
-    prompt = PROMPT_TEMPLATE.format(context=build_context(hits), question=text)
+    history = get_history(session_id) if session_id else []
+    history_text = "\n".join(
+        f"Q: {turn['question']}\nA: {turn['answer']}" for turn in history
+    ) or "(no previous conversation)"
+    prompt = PROMPT_TEMPLATE.format(
+        context=build_context(hits), question=text, history=history_text
+    )
     reply = ask_llm(prompt)
+    if session_id:
+        add_turn(session_id, text, reply)
     return {
         "answer": reply,
         "citations": make_citations(hits),

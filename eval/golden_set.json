@@ -1,0 +1,17 @@
+[
+{"id": "B01", "type": "retrieval", "question": "How long can I stay in the UK as a Standard Visitor?", "expected_doc": "uk_visitor_001"},
+{"id": "B02", "type": "retrieval", "question": "Can a visitor work in the UK?", "expected_doc": "uk_visitor_002"},
+{"id": "B03", "type": "retrieval", "question": "How much money do I need for a UK student visa?", "expected_doc": "uk_study_001"},
+{"id": "B04", "type": "retrieval", "question": "Can my family members come with me on a UK student visa?", "expected_doc": "uk_dep_001"},
+{"id": "B05", "type": "retrieval", "question": "What English language requirement applies to a UK student visa?", "expected_doc": "uk_study_002"},
+{"id": "B06", "type": "retrieval", "question": "What is a CAS for the UK student route?", "expected_doc": "uk_study_003"},
+{"id": "B07", "type": "retrieval", "question": "What does the Pakistan Passports Act 1974 say about passport offences?", "expected_doc": "pk_law_001"},
+{"id": "B08", "type": "retrieval", "question": "What is the protector stamp for Pakistanis going abroad for work?", "expected_doc": "pk_law_002"},
+{"id": "B09", "type": "retrieval", "question": "Who can be placed on the Exit Control List in Pakistan?", "expected_doc": "pk_law_003"},
+{"id": "B10", "type": "retrieval", "question": "What do the Pakistan Passport Rules 1974 say about passport renewal?", "expected_doc": "pk_law_004"},
+{"id": "B11", "type": "retrieval", "question": "How long can I stay in Canada as a visitor?", "expected_doc": "ca_visitor_001"},
+{"id": "B12", "type": "retrieval", "question": "How do I apply for a Canada visitor visa?", "expected_doc": "ca_visitor_002"},
+{"id": "B13", "type": "retrieval", "question": "How much money do I need to show for a Canada study permit?", "expected_doc": "ca_study_002"},
+{"id": "B14", "type": "retrieval", "question": "Which institutions are designated learning institutions in Canada?", "expected_doc": "ca_study_003"},
+{"id": "B15", "type": "retrieval", "question": "What is the fee for HEC degree attestation?", "expected_doc": "hec_attest_001"}
+]
